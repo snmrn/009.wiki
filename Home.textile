@@ -1,33 +1,32 @@
 h2. 知っちゃった
 
+▋Music
+
+Sound & Writing & Prod.
+
 |\2.椎乃味醂 (Sheeno mirin)|
-|"Twitter":https://twitter.com/sheeno3rin|"NicoNico":https://goo.gl/ro3HNJ|
+|"Twitter":https://twitter.com/sheeno3rin|"Web":https://lit.link/sheeno3rin|
 
-|\2.氵戔マ (Asama)|
-|"Twitter":https://twitter.com/dm_owr|"Profile":https://html.co.jp/dm_owr|
+▋Video
 
-<table>
-  <tr>
-    <td colspan="3">椎乃味醂 (Sheeno mirin)</td>
-  </tr>
-  <tr>
-    <th>Twitter":https://twitter.com/dm_owr</th>
-    <th>B</th>
-    <th>C</th>
-  </tr>
+Character illustration
+
+|\2.氵戔マ (Asama)　　　　|
+|"Twitter":https://twitter.com/dm_owr|"Web":https://html.co.jp/dm_owr|
+
+Composition
+
+|\2.柚璃遥 (Yuzuri Hal)　　|
+|"Twitter":https://twitter.com/Yuzuri_Hal|"Web":https://yuzurihal.work/|
+
+▋Others
+
+Language Support
+
+|\2.Tackmyn Y.　　　　　　|
+|"Twitter":https://twitter.com/YorseTc|"Web":https://tackmyn.livedoor.blog/|
 
 
-Illustration : Asama
-Twitter https://twitter.com/dm_owr
+Powerd by "StudioGnu":https://twitter.com/StudioGnu
 
-Composition & Collage Art : Yuzuri Hal
-Twitter[https://twitter.com/Yuzuri_Hal]
-Web[https://yuzurihal.work/]
-
-Language Support : Tackmyn Y.
-Twitter [https://twitter.com/YorseTc]
-Web [https://tackmyn.livedoor.blog/]
-
-Powerd by StudioGnu
-[https://twitter.com/StudioGnu]
 
