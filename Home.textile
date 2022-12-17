@@ -1,10 +1,21 @@
 h2. 知っちゃった
 
-|\2.椎乃味醂 (Sheeno mirin)　　　　　　　　　　　　　　　　　　　|
+|\2.椎乃味醂 (Sheeno mirin)|
 |"Twitter":https://twitter.com/sheeno3rin|"NicoNico":https://goo.gl/ro3HNJ|
 
-|\2.氵戔マ (Asama)　　　　　　　　　　　　　　　　　　　　　　　|
-|"Twitter":https://twitter.com/dm_owr|"Profile　":https://html.co.jp/dm_owr|
+|\2.氵戔マ (Asama)|
+|"Twitter":https://twitter.com/dm_owr|"Profile":https://html.co.jp/dm_owr|
+
+<table>
+  <tr>
+    <td colspan="3">椎乃味醂 (Sheeno mirin)</td>
+  </tr>
+  <tr>
+    <th>Twitter":https://twitter.com/dm_owr</th>
+    <th>B</th>
+    <th>C</th>
+  </tr>
+
 
 Illustration : Asama
 Twitter https://twitter.com/dm_owr
